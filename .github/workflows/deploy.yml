@@ -8,10 +8,11 @@ env:
   MONGODB_DB_NAME: gha_db
 jobs:
   test:
+    enviornment: testing
     env:
       MONGODB_CLUSTER_ADDRESS: cluster0.qj7tj8a.mongodb.net
-      MONGODB_USERNAME: ${{secrets.MONGODB_USERNAME}}
-      MONGODB_PASSWORD: ${{secrets.MONGODB_PASSWORD}}
+      MONGODB_USERNAME: ${{secrets.MONGODB_USERNAME_TESTING}}
+      MONGODB_PASSWORD: ${{secrets.MONGODB_PASSWORD_TESTING}}
       PORT: 8080
     runs-on: ubuntu-latest
     steps:
