@@ -28,7 +28,7 @@ jobs:
         run: npm test
       - name: Output information
         run: |
-          echo "MONGOD_USERNAME:${{ evn.MONGODB_USERNAME }}"
+          echo "MONGOD_USERNAME:${{ env.MONGODB_USERNAME }}"
   deploy:
     needs: test
     runs-on: ubuntu-latest
